@@ -1,3 +1,6 @@
+<img width="1911" height="946" alt="Screenshot 2026-12-06 132501" src="https://github.com/user-attachments/assets/ebe9c078-cf92-4b93-bbdb-2ba3c1d95344" />
+<img width="1911" height="927" alt="Screenshot 2026-12-06 132445" src="https://github.com/user-attachments/assets/ac9ee25e-ae6e-4f4b-bbd4-b68b3676f0f5" />
+<img width="1911" height="947" alt="Screenshot 2026-12-06 132423" src="https://github.com/user-attachments/assets/222d1b5b-50c0-4d40-8e71-b0dfb6e4c44f" />
 # BlinkIT Grocery Sales Analysis — Sapphire IQ
 
 An end-to-end, interactive **Retail & Grocery Sales Analytics Dashboard** built with Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly, OpenPyXL, FPDF2, and Streamlit using the real `BlinkIT Grocery Data.xlsx` dataset (8,523 records, 12 columns).
